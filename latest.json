@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "station_count": 8154,
-  "data_updated": "2026-12-01T10:00:30.000Z",
+  "data_updated": "2026-12-01T16:00:35.004Z",
   "available_from": "2026-08-15",
-  "available_to": "2026-12-01",
-  "files": 109
+  "available_to": "2026-12-02",
+  "files": 110
 }
